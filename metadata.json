@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Garden",
+  "description": "An interactive bioluminescent midnight garden where you catch glowing raindrops, nurture luminous flowers, and harvest essence to soft pentatonic wind chimes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
